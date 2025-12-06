@@ -1,0 +1,42 @@
+# Binaries
+bin/
+tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+postbird
+
+# Test coverage
+coverage.out
+coverage.html
+*.test
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Air
+air.log
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Docker volumes
+data/
+
